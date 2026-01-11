@@ -1,12 +1,10 @@
-.PHONY: test-service-a test-service-b
+.PHONY: test-service-a test-service-b env-init env-show
 
 test-service-a:
 	cd service-a && go test -v ./tests
 
 test-service-b:
 	cd service-b && go test -v ./tests
-
-.PHONY: env-init env-show
 
 env-init:
 	@KEY="$(WEATHER_API_KEY)"; \
